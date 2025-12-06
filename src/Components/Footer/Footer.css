@@ -1,0 +1,25 @@
+.site-footer{ background: linear-gradient(180deg, rgba(6,182,212,0.08), rgba(255, 235, 238, 0.04)); color:#072233; padding:36px 0; margin-top:40px }
+.footer-inner{ display:flex; justify-content:space-between; gap:20px; align-items:flex-start }
+.footer-left h3{ margin-bottom:8px; color:var(--accent); font-family: 'Poppins', sans-serif }
+.footer-left p{ color: #334155 }
+.footer-right p{ margin:6px 0; color: #334155 }
+@media (max-width:768px){ .footer-inner{ flex-direction:column; } }
+
+.footer-col{ flex:1 }
+.footer-brand{ max-width:320px }
+.socials{ display:flex; gap:10px; margin-top:10px }
+.social{ display:inline-flex; width:40px; height:40px; align-items:center; justify-content:center; background:linear-gradient(135deg,var(--accent),var(--accent-2)); border-radius:10px; color:#fff; text-decoration:none }
+.social svg{ display:block }
+.footer-top ul{ list-style:none; padding:0; margin:0 }
+.top-item{ display:flex; gap:12px; align-items:center; margin:10px 0; padding:6px; border-radius:10px; transition:transform .18s ease, background .18s ease }
+.top-item:hover{ transform:translateX(6px); background:linear-gradient(90deg, rgba(6,182,212,0.06), rgba(255,107,129,0.02)) }
+.top-item .thumb{ width:64px; height:64px; flex:0 0 64px; border-radius:10px; overflow:hidden; background:linear-gradient(180deg,#fff,#f8fafc); display:inline-block; box-shadow:0 6px 18px rgba(9,30,63,0.08) }
+.top-item .thumb img{ width:100%; height:100%; object-fit:cover; display:block }
+.top-name{ font-size:14px; font-weight:700; line-height:1.1; color:#0f172a }
+.top-meta{ font-size:12px; color:#475569; margin-top:4px }
+.rating-badge{ display:inline-block; background:linear-gradient(90deg,var(--accent-3),var(--accent-2)); color:#072233; padding:4px 8px; border-radius:8px; font-weight:700; font-size:12px }
+.footer-contact .newsletter input{ padding:8px 10px; border-radius:6px; border:1px solid rgba(255,255,255,0.08); background:transparent; color:inherit }
+.footer-contact .btn{ background:linear-gradient(90deg,var(--accent-2),var(--accent)); border:none; padding:8px 10px; border-radius:8px; cursor:pointer; color:#fff; font-weight:600 }
+.footer-bottom{ text-align:center; padding:12px 0; color:#b8d9ff; margin-top:18px; border-top:1px solid rgba(255,255,255,0.03) }
+
+@media (max-width:900px){ .footer-inner{ gap:12px } .footer-top{ order:2 } .footer-contact{ order:3 } }

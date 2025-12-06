@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   font-family: "Nunito Sans", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+
+}
+
+:root{
+  --bg:#fffaf6;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#06b6d4; 
+  --accent-2:#ff6b81; 
+  --accent-3:#ffd166; 
+  --radius:10px;
+}
+
+html,body,#root{ height:100%; }
+body{
+  background: var(--bg);
+  color: #0f172a;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+a{ color: inherit }
+button{ font-family: inherit }
+.container{ max-width:1200px; margin:0 auto }
+
+.btn{ display:inline-block; background:var(--accent); color:#fff; padding:10px 14px; border-radius:8px; border:none; cursor:pointer }
+.shadow-sm{ box-shadow: 0 6px 18px rgba(10,10,10,0.06) }

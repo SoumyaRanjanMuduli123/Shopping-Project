@@ -1,0 +1,14 @@
+
+.product-detail{
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+}
+.product-detail img{
+  width: 100%;
+  border-radius: 8px;
+}
+.product-info h1{ margin: 0 0 8px 0 }
+.product-info h2{ margin: 4px 0; color: #0f172a }
+.product-info p{ color: #6b7280 }
+.product-actions button{ cursor: pointer }

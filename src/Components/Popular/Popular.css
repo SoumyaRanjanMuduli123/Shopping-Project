@@ -1,0 +1,8 @@
+ .popular{
+	 padding: 40px 24px;
+	 background: transparent;
+ }
+
+.popular h1{ font-size: 22px; margin-bottom: 8px }
+.popular-item{ display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px }
+
