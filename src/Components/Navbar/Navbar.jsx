@@ -14,7 +14,8 @@ const Navbar = () => {
     <div className='navbar'>
         <div className="nav-logo">
             <img src={logo} alt="" height="100px" />
-            <p>Muduli's Shop</p>
+            <p>Maa Bramhani Devi </p>
+            <p>Cloth Store</p>
         </div>
         <ul className='nav-menu'>
             <li onClick={()=>{setMenu("home")}}><Link style={{textDecoration:"none",color:"#626262"}} to="/">Home</Link> {menu === "home" ? <hr/>:<></>}</li>

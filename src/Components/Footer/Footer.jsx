@@ -28,7 +28,7 @@ const Footer = () => {
     <footer className="site-footer">
       <div className="container footer-inner">
         <div className="footer-col footer-brand">
-          <h3>Muduli's Shop</h3>
+          <h3>Maa Bramhani Devi Cloth Store</h3>
           <p>Quality clothing for everyone. Fast delivery &amp; easy returns.</p>
           <div className="socials" aria-hidden>
             <a href="#" aria-label="facebook" className="social" title="Facebook">
@@ -74,7 +74,7 @@ const Footer = () => {
 
         <div className="footer-col footer-contact">
           <h4>Contact</h4>
-          <p>Email: <a href="mailto:pratapchandramuduli99@gmail.com">pratapchandramuduli99@gmail.com</a></p>
+          <p>Email: <a href="mailto:pratapchandramuduli5@gmail.com">pratapchandramuduli5@gmail.com</a></p>
           <p>Phone: <a href="tel:7008747703">7008747703</a></p>
 
           <form onSubmit={subscribe} className="newsletter">
@@ -86,7 +86,7 @@ const Footer = () => {
           </form>
         </div>
       </div>
-      <div className="footer-bottom">© {new Date().getFullYear()} Muduli's Shop — All rights reserved</div>
+      <div className="footer-bottom">© {new Date().getFullYear()} Maa Bramhani Devi Cloth Store — All rights reserved</div>
     </footer>
   )
 }
